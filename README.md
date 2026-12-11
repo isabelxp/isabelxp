@@ -28,4 +28,4 @@ Soy desarrollador Android. Me enfoco en crear aplicaciones móviles mantenibles,
 ## 📫 Contacto
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/joseris_isabel/)
-[![LinkedIn](https://www.linkedin.com/in/joseris-isabel-indriago-rondon-189a69117/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseris-isabel-indriago-rondon-189a69117/)
